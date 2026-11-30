@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="theme-color" content="#180f20">
+      <title> Букетик для солнышка </title>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+      <main class="scene">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+        <header class="intro">
+          <span class="eyebrow">Приготовься Зая</span>
+          <h1>Этот букет — <em>тебе</em></h1>
+          <p>Пять альстромерий, два диантуса. И все для кошечки.</p>
+        </header>
+
+        <section class="bouquet-stage" aria-label="Анимированный букет из альстромерий и диантусов">
+          <div class="sparkles" aria-hidden="true">
+            <i>✦</i><i>✧</i><i>·</i><i>✦</i><i>✧</i><i>·</i><i>✦</i>
+          </div>
+          <div class="bouquet" id="bouquet">
+            <div class="stems" aria-hidden="true">
+              <span class="stem stem-1"></span><span class="stem stem-2"></span>
+              <span class="stem stem-3"></span><span class="stem stem-4"></span>
+              <span class="stem stem-5"></span><span class="stem stem-6"></span>
+              <span class="stem stem-7"></span>
+            </div>
+            <div class="leaves" aria-hidden="true">
+              <span class="leaf leaf-1"></span><span class="leaf leaf-2"></span>
+              <span class="leaf leaf-3"></span><span class="leaf leaf-4"></span>
+              <span class="leaf leaf-5"></span><span class="leaf leaf-6"></span>
+            </div>
+            <div class="flowers">
+              <img class="flower flower-1" src="assets/alstroemeria-red.svg" alt="Красная альстромерия">
+              <img class="flower flower-2" src="assets/alstroemeria-pink.svg" alt="Розовая альстромерия">
+              <img class="flower flower-3" src="assets/dianthus-pink.svg" alt="Нежно-розовый диантус">
+              <img class="flower flower-4" src="assets/alstroemeria-lilac.svg" alt="Лиловая альстромерия">
+              <img class="flower flower-5" src="assets/dianthus-white.svg" alt="Белый диантус">
+              <img class="flower flower-6" src="assets/alstroemeria-coral.svg" alt="Коралловая альстромерия">
+              <img class="flower flower-7" src="assets/alstroemeria-white.svg" alt="Белая альстромерия">
+            </div>
+            <div class="wrap wrap-back"></div>
+            <div class="wrap wrap-front"></div>
+            <div class="ribbon"><span>для тебя</span></div>
+          </div>
+          <div class="ground-glow"></div>
+        </section>
+
+        <div class="controls">
+          <button id="revealButton" class="reveal-button" type="button">
+            <span class="button-icon">✿</span><span>Принять сюрпризек</span>
+          </button>
+          <p class="hint" id="hint">Нажми — и цветы раскроются</p>
+        </div>
+
+        <footer> Только твой букетек <span>♥</span></footer>
+      </main>
+      <script src="animation.js"></script>
+    </body>
+</html>
