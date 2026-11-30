@@ -11,7 +11,7 @@ function showBouquet() {
   isOpen = true;
 
   revealButton.querySelector('span:last-child').textContent = 'Показать ещё раз';
-  hint.textContent = 'Пусть этот букет напоминает тебе, как сильно ты любима ♥';
+  hint.textContent = 'Пусть этот букет напоминает тебе, что я тебя все еще люблю ♥';
 }
 
 revealButton.addEventListener('click', showBouquet);
